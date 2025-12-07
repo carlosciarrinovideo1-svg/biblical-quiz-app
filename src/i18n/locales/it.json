@@ -1,0 +1,179 @@
+{
+  "app": {
+    "title": "Quiz Biblico",
+    "subtitle": "Metti alla prova la tua conoscenza della Bibbia"
+  },
+  "home": {
+    "welcome": "Benvenuto",
+    "selectCategory": "Seleziona una Categoria",
+    "features": {
+      "questions": "domande per categoria",
+      "timer": "timer per domanda",
+      "adaptive": "difficoltà adattiva",
+      "multilang": "supporto multilingua"
+    },
+    "startQuiz": "Inizia Quiz"
+  },
+  "quiz": {
+    "backToMenu": "Torna al Menu",
+    "question": "Domanda",
+    "of": "di",
+    "score": "Punteggio"
+  },
+  "results": {
+    "completed": "Quiz Completato!",
+    "yourScore": "Il Tuo Punteggio",
+    "correct": "Corretto",
+    "messages": {
+      "excellent": "Eccellente! Conosci perfettamente la Bibbia!",
+      "great": "Ottimo lavoro! Hai una buona conoscenza biblica!",
+      "good": "Buon risultato! Continua a studiare la Parola!",
+      "keepGoing": "Non arrenderti! La Bibbia ha ancora molto da insegnarti!"
+    },
+    "retry": "Riprova",
+    "mainMenu": "Menu Principale"
+  },
+  "categories": {
+    "oldTestament": {
+      "name": "Antico Testamento",
+      "description": "Dalla creazione fino ai profeti"
+    },
+    "newTestament": {
+      "name": "Nuovo Testamento",
+      "description": "La vita di Gesù e gli apostoli"
+    },
+    "biblicalCharacters": {
+      "name": "Personaggi Biblici",
+      "description": "I grandi protagonisti della Bibbia"
+    },
+    "pentateuch": {
+      "name": "Pentateuco",
+      "description": "I primi cinque libri della Bibbia"
+    },
+    "minorProphets": {
+      "name": "Profeti Minori",
+      "description": "I dodici profeti minori"
+    },
+    "fourGospels": {
+      "name": "I Quattro Vangeli",
+      "description": "Matteo, Marco, Luca e Giovanni"
+    },
+    "paulineLetters": {
+      "name": "Lettere Paoline",
+      "description": "Gli scritti dell'apostolo Paolo"
+    },
+    "wisdom": {
+      "name": "Sapienza",
+      "description": "Proverbi, Ecclesiaste e Siracide"
+    },
+    "prophecies": {
+      "name": "Profezie",
+      "description": "Le profezie messianiche"
+    },
+    "miracles": {
+      "name": "Miracoli",
+      "description": "I miracoli di Gesù e dei profeti"
+    }
+  },
+  "quizTypes": {
+    "specialQuizzes": "Quiz Speciali",
+    "thematic": {
+      "title": "Quiz Tematici",
+      "description": "Scegli una categoria specifica"
+    },
+    "fullBible": {
+      "title": "Tutta la Bibbia",
+      "description": "Domande da tutte le categorie"
+    },
+    "random": {
+      "title": "Quiz Casuale",
+      "description": "Domande casuali miste"
+    }
+  },
+  "difficulty": {
+    "easy": "Facile",
+    "medium": "Medio",
+    "hard": "Difficile"
+  },
+  "scoring": {
+    "correct": "+5 punti",
+    "incorrect": "-1 punto"
+  },
+  "stats": {
+    "yourProgress": "I Tuoi Progressi",
+    "totalQuestions": "Domande Totali",
+    "categories": "Categorie",
+    "difficultyLevels": "Livelli di Difficoltà",
+    "quizzesCompleted": "Quiz Completati",
+    "correctAnswers": "Risposte Corrette",
+    "accuracy": "Precisione",
+    "streak": "Serie Consecutiva"
+  },
+  "levels": {
+    "level": "Livello",
+    "progress": "Progresso",
+    "novice": "Novizio",
+    "apprentice": "Apprendista",
+    "student": "Studente",
+    "scholar": "Studioso",
+    "expert": "Esperto",
+    "master": "Maestro",
+    "sage": "Saggio",
+    "prophet": "Profeta",
+    "apostle": "Apostolo",
+    "patriarch": "Patriarca"
+  },
+  "dailyVerse": {
+    "title": "Versetto del Giorno",
+    "savedToFavorites": "Salvato nei preferiti",
+    "removedFromFavorites": "Rimosso dai preferiti"
+  },
+  "motivational": {
+    "keepGoing": "Continua così! Stai andando alla grande!",
+    "youreGreat": "Sei fantastico! Non mollare!",
+    "learnedToday": "Oggi hai imparato qualcosa di nuovo!",
+    "everyStep": "Ogni passo ti avvicina alla conoscenza!",
+    "amazing": "Incredibile! Continua a crescere nella fede!"
+  },
+  "common": {
+    "back": "Indietro",
+    "next": "Avanti",
+    "start": "Inizia",
+    "finish": "Termina"
+  },
+  "leaderboard": {
+    "title": "Classifica",
+    "rank": "Posizione",
+    "player": "Giocatore",
+    "score": "Punteggio",
+    "quizzes": "Quiz",
+    "noScores": "Ancora nessun punteggio",
+    "you": "Tu"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Visualizza i tuoi progressi dettagliati"
+  },
+  "study": {
+    "title": "Studio"
+  },
+  "bible": {
+    "title": "Bibbia"
+  },
+  "dailyChallenges": {
+    "title": "Sfide Giornaliere",
+    "subtitle": "Completa le sfide per guadagnare XP bonus",
+    "completed": "Completato!",
+    "claim": "Riscuoti",
+    "xpBonus": "XP Bonus",
+    "progress": "Progresso",
+    "challenges": {
+      "completeQuiz": "Completa un quiz",
+      "perfectScore": "Ottieni un punteggio perfetto",
+      "threeQuizzes": "Completa 3 quiz",
+      "hardQuestion": "Rispondi a una domanda difficile",
+      "streakDay": "Mantieni la tua serie giornaliera"
+    },
+    "refreshIn": "Nuove sfide tra"
+  }
+}

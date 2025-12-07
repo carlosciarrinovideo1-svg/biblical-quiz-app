@@ -1,0 +1,179 @@
+{
+  "app": {
+    "title": "Quiz Biblique",
+    "subtitle": "Testez votre connaissance de la Bible"
+  },
+  "home": {
+    "welcome": "Bienvenue",
+    "selectCategory": "Sélectionnez une Catégorie",
+    "features": {
+      "questions": "questions par catégorie",
+      "timer": "minuterie par question",
+      "adaptive": "difficulté adaptative",
+      "multilang": "support multilingue"
+    },
+    "startQuiz": "Commencer le Quiz"
+  },
+  "quiz": {
+    "backToMenu": "Retour au Menu",
+    "question": "Question",
+    "of": "sur",
+    "score": "Score"
+  },
+  "results": {
+    "completed": "Quiz Terminé!",
+    "yourScore": "Votre Score",
+    "correct": "Correct",
+    "messages": {
+      "excellent": "Excellent! Vous connaissez parfaitement la Bible!",
+      "great": "Bon travail! Vous avez une bonne connaissance biblique!",
+      "good": "Bon résultat! Continuez à étudier la Parole!",
+      "keepGoing": "N'abandonnez pas! La Bible a encore beaucoup à vous apprendre!"
+    },
+    "retry": "Réessayer",
+    "mainMenu": "Menu Principal"
+  },
+  "categories": {
+    "oldTestament": {
+      "name": "Ancien Testament",
+      "description": "De la création aux prophètes"
+    },
+    "newTestament": {
+      "name": "Nouveau Testament",
+      "description": "La vie de Jésus et des apôtres"
+    },
+    "biblicalCharacters": {
+      "name": "Personnages Bibliques",
+      "description": "Les grands protagonistes de la Bible"
+    },
+    "pentateuch": {
+      "name": "Pentateuque",
+      "description": "Les cinq premiers livres de la Bible"
+    },
+    "minorProphets": {
+      "name": "Prophètes Mineurs",
+      "description": "Les douze prophètes mineurs"
+    },
+    "fourGospels": {
+      "name": "Les Quatre Évangiles",
+      "description": "Matthieu, Marc, Luc et Jean"
+    },
+    "paulineLetters": {
+      "name": "Lettres Pauliniennes",
+      "description": "Les écrits de l'apôtre Paul"
+    },
+    "wisdom": {
+      "name": "Sagesse",
+      "description": "Proverbes, Ecclésiaste et Siracide"
+    },
+    "prophecies": {
+      "name": "Prophéties",
+      "description": "Les prophéties messianiques"
+    },
+    "miracles": {
+      "name": "Miracles",
+      "description": "Les miracles de Jésus et des prophètes"
+    }
+  },
+  "quizTypes": {
+    "specialQuizzes": "Quiz Spéciaux",
+    "thematic": {
+      "title": "Quiz Thématiques",
+      "description": "Choisissez une catégorie spécifique"
+    },
+    "fullBible": {
+      "title": "Bible Complète",
+      "description": "Questions de toutes les catégories"
+    },
+    "random": {
+      "title": "Quiz Aléatoire",
+      "description": "Questions aléatoires mixtes"
+    }
+  },
+  "difficulty": {
+    "easy": "Facile",
+    "medium": "Moyen",
+    "hard": "Difficile"
+  },
+  "scoring": {
+    "correct": "+5 points",
+    "incorrect": "-1 point"
+  },
+  "stats": {
+    "yourProgress": "Votre Progrès",
+    "totalQuestions": "Questions Totales",
+    "categories": "Catégories",
+    "difficultyLevels": "Niveaux de Difficulté",
+    "quizzesCompleted": "Quiz Terminés",
+    "correctAnswers": "Réponses Correctes",
+    "accuracy": "Précision",
+    "streak": "Série"
+  },
+  "levels": {
+    "level": "Niveau",
+    "progress": "Progrès",
+    "novice": "Novice",
+    "apprentice": "Apprenti",
+    "student": "Étudiant",
+    "scholar": "Érudit",
+    "expert": "Expert",
+    "master": "Maître",
+    "sage": "Sage",
+    "prophet": "Prophète",
+    "apostle": "Apôtre",
+    "patriarch": "Patriarche"
+  },
+  "dailyVerse": {
+    "title": "Verset du Jour",
+    "savedToFavorites": "Enregistré dans les favoris",
+    "removedFromFavorites": "Supprimé des favoris"
+  },
+  "motivational": {
+    "keepGoing": "Continuez comme ça! Vous faites du super travail!",
+    "youreGreat": "Vous êtes formidable! N'abandonnez pas!",
+    "learnedToday": "Vous avez appris quelque chose de nouveau aujourd'hui!",
+    "everyStep": "Chaque pas vous rapproche de la connaissance!",
+    "amazing": "Incroyable! Continuez à grandir dans la foi!"
+  },
+  "common": {
+    "back": "Retour",
+    "next": "Suivant",
+    "start": "Commencer",
+    "finish": "Terminer"
+  },
+  "leaderboard": {
+    "title": "Classement",
+    "rank": "Rang",
+    "player": "Joueur",
+    "score": "Score",
+    "quizzes": "Quiz",
+    "noScores": "Pas encore de scores",
+    "you": "Vous"
+  },
+  "dashboard": {
+    "title": "Tableau de Bord",
+    "subtitle": "Visualisez vos progrès détaillés"
+  },
+  "study": {
+    "title": "Étude"
+  },
+  "bible": {
+    "title": "Bible"
+  },
+  "dailyChallenges": {
+    "title": "Défis Quotidiens",
+    "subtitle": "Complétez des défis pour gagner des XP bonus",
+    "completed": "Terminé!",
+    "claim": "Réclamer",
+    "xpBonus": "XP Bonus",
+    "progress": "Progrès",
+    "challenges": {
+      "completeQuiz": "Terminer un quiz",
+      "perfectScore": "Obtenir un score parfait",
+      "threeQuizzes": "Terminer 3 quiz",
+      "hardQuestion": "Répondre à une question difficile",
+      "streakDay": "Maintenir votre série quotidienne"
+    },
+    "refreshIn": "Nouveaux défis dans"
+  }
+}

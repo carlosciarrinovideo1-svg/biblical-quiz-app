@@ -1,0 +1,179 @@
+{
+  "app": {
+    "title": "Bible Quiz",
+    "subtitle": "Test your knowledge of the Bible"
+  },
+  "home": {
+    "welcome": "Welcome",
+    "selectCategory": "Select a Category",
+    "features": {
+      "questions": "questions per category",
+      "timer": "timer per question",
+      "adaptive": "adaptive difficulty",
+      "multilang": "multilanguage support"
+    },
+    "startQuiz": "Start Quiz"
+  },
+  "quiz": {
+    "backToMenu": "Back to Menu",
+    "question": "Question",
+    "of": "of",
+    "score": "Score"
+  },
+  "results": {
+    "completed": "Quiz Completed!",
+    "yourScore": "Your Score",
+    "correct": "Correct",
+    "messages": {
+      "excellent": "Excellent! You know the Bible perfectly!",
+      "great": "Great job! You have good biblical knowledge!",
+      "good": "Good result! Keep studying the Word!",
+      "keepGoing": "Don't give up! The Bible has much more to teach you!"
+    },
+    "retry": "Retry",
+    "mainMenu": "Main Menu"
+  },
+  "categories": {
+    "oldTestament": {
+      "name": "Old Testament",
+      "description": "From creation to the prophets"
+    },
+    "newTestament": {
+      "name": "New Testament",
+      "description": "The life of Jesus and the apostles"
+    },
+    "biblicalCharacters": {
+      "name": "Biblical Characters",
+      "description": "The great protagonists of the Bible"
+    },
+    "pentateuch": {
+      "name": "Pentateuch",
+      "description": "The first five books of the Bible"
+    },
+    "minorProphets": {
+      "name": "Minor Prophets",
+      "description": "The twelve minor prophets"
+    },
+    "fourGospels": {
+      "name": "The Four Gospels",
+      "description": "Matthew, Mark, Luke and John"
+    },
+    "paulineLetters": {
+      "name": "Pauline Letters",
+      "description": "The writings of the apostle Paul"
+    },
+    "wisdom": {
+      "name": "Wisdom",
+      "description": "Proverbs, Ecclesiastes and Sirach"
+    },
+    "prophecies": {
+      "name": "Prophecies",
+      "description": "The messianic prophecies"
+    },
+    "miracles": {
+      "name": "Miracles",
+      "description": "The miracles of Jesus and the prophets"
+    }
+  },
+  "quizTypes": {
+    "specialQuizzes": "Special Quizzes",
+    "thematic": {
+      "title": "Thematic Quizzes",
+      "description": "Choose a specific category"
+    },
+    "fullBible": {
+      "title": "Full Bible",
+      "description": "Questions from all categories"
+    },
+    "random": {
+      "title": "Random Quiz",
+      "description": "Mixed random questions"
+    }
+  },
+  "difficulty": {
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard"
+  },
+  "scoring": {
+    "correct": "+5 points",
+    "incorrect": "-1 point"
+  },
+  "stats": {
+    "yourProgress": "Your Progress",
+    "totalQuestions": "Total Questions",
+    "categories": "Categories",
+    "difficultyLevels": "Difficulty Levels",
+    "quizzesCompleted": "Quizzes Completed",
+    "correctAnswers": "Correct Answers",
+    "accuracy": "Accuracy",
+    "streak": "Streak"
+  },
+  "levels": {
+    "level": "Level",
+    "progress": "Progress",
+    "novice": "Novice",
+    "apprentice": "Apprentice",
+    "student": "Student",
+    "scholar": "Scholar",
+    "expert": "Expert",
+    "master": "Master",
+    "sage": "Sage",
+    "prophet": "Prophet",
+    "apostle": "Apostle",
+    "patriarch": "Patriarch"
+  },
+  "dailyVerse": {
+    "title": "Verse of the Day",
+    "savedToFavorites": "Saved to favorites",
+    "removedFromFavorites": "Removed from favorites"
+  },
+  "motivational": {
+    "keepGoing": "Keep going! You're doing great!",
+    "youreGreat": "You're awesome! Don't give up!",
+    "learnedToday": "You learned something new today!",
+    "everyStep": "Every step brings you closer to knowledge!",
+    "amazing": "Amazing! Keep growing in faith!"
+  },
+  "common": {
+    "back": "Back",
+    "next": "Next",
+    "start": "Start",
+    "finish": "Finish"
+  },
+  "leaderboard": {
+    "title": "Leaderboard",
+    "rank": "Rank",
+    "player": "Player",
+    "score": "Score",
+    "quizzes": "Quizzes",
+    "noScores": "No scores yet",
+    "you": "You"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "View your detailed progress"
+  },
+  "study": {
+    "title": "Study"
+  },
+  "bible": {
+    "title": "Bible"
+  },
+  "dailyChallenges": {
+    "title": "Daily Challenges",
+    "subtitle": "Complete challenges to earn bonus XP",
+    "completed": "Completed!",
+    "claim": "Claim",
+    "xpBonus": "Bonus XP",
+    "progress": "Progress",
+    "challenges": {
+      "completeQuiz": "Complete a quiz",
+      "perfectScore": "Get a perfect score",
+      "threeQuizzes": "Complete 3 quizzes",
+      "hardQuestion": "Answer a hard question",
+      "streakDay": "Keep your daily streak"
+    },
+    "refreshIn": "New challenges in"
+  }
+}
